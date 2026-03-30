@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo" id="logo">🚥</div>
+      <div class="tooltip" id="tooltip">
+        <img src="https://upload.wikimedia.org/wikipedia/en/8/82/Lightning_McQueen.png" alt="Автор">
+        <p>Автор: Веленчук Володимир<br>Студент групи №311</p>
+      </div>
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="filters">
+      <button data-filter="all">Усі</button>
+      <button data-filter="JavaScript">JavaScript</button>
+      <button data-filter="Work with text">Work with text</button>
+      <button data-filter="2D Graphics">2D Graphics</button>
+    </section>
+
+    <section id="card-container" class="card-container">
+      <!-- Карточки додаються через JS -->
+    </section>
+
+    <button id="load-more">Завантажити ще</button>
+  </main>
+
+  <div id="subscription-popup" class="popup">
+    <p>Підпишіться на оновлення!</p>
+    <button id="accept-subscription">Підписатися</button>
+    <button id="decline-subscription">Ні, дякую</button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
